@@ -1,0 +1,36 @@
+[2026-12-19 17:26:08] USER: hi
+[2026-12-19 17:26:08] BOT (greeting | score=1.00): Hey! How can I help you today?
+
+[2026-12-19 17:26:12] USER: what can i do
+[2026-12-19 17:26:12] BOT (fallback | score=0.00): I'm not sure I understood that. You can ask me about pricing, working hours, location, refunds, order status, or support.
+
+[2026-12-19 17:26:19] USER: what is your office timing
+[2026-12-19 17:26:19] BOT (location | score=1.00): Our main office is located in Mumbai, Maharashtra.
+
+[2026-12-19 17:26:36] USER: how much does it cose?
+[2026-12-19 17:26:36] BOT (pricing | score=0.60): Our Basic plan is ₹499/month and Pro is ₹1,299/month. Would you like details on the Pro plan?
+
+[2026-12-19 17:26:51] USER: i want to cancel my subscription
+[2026-12-19 17:26:51] BOT (refund | score=0.86): We offer a 14-day full refund on all new subscriptions. No questions asked.
+
+[2026-12-19 17:27:02] USER: thants awsome
+[2026-12-19 17:27:02] BOT (fallback | score=0.00): I'm not sure I understood that. You can ask me about pricing, working hours, location, refunds, order status, or support.
+
+[2026-12-19 17:27:12] USER: so what is my order status
+[2026-12-19 17:27:12] BOT (order_status | score=1.00): In demo mode: your latest order is currently in transit and expected within 2 business days.
+
+[2026-12-19 17:27:16] USER: thankyou
+[2026-12-19 17:27:16] BOT (fallback | score=0.00): I'm not sure I understood that. You can ask me about pricing, working hours, location, refunds, order status, or support.
+
+[2026-12-19 17:27:26] USER: i want support
+[2026-12-19 17:27:26] BOT (refund | score=0.44): We offer a 14-day full refund on all new subscriptions. No questions asked.
+
+[2026-12-19 17:27:54] USER: i want to talk to human
+[2026-12-19 17:27:54] BOT (support | score=0.87): You can reach our support team at support@example.com or call +91-90000-00000.
+
+[2026-12-19 17:28:00] USER: thanks a lot
+[2026-12-19 17:28:00] BOT (thanks | score=1.00): You're welcome!
+
+[2026-12-19 17:28:04] USER: bye
+[2026-12-19 17:28:04] BOT (goodbye | score=1.00): Goodbye! Have a great day.
+

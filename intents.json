@@ -1,0 +1,65 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "anyone there"],
+      "responses": ["Hey! How can I help you today?", "Hello! What can I assist you with?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "exit", "quit", "catch you later"],
+      "responses": ["Goodbye! Have a great day.", "See you later! Reach out anytime."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "appreciate it", "much appreciated", "helpful"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    },
+    {
+      "tag": "about",
+      "patterns": ["who are you", "what can you do", "help", "what do you know"],
+      "responses": ["I'm an NLP-powered support chatbot. Ask me about pricing, working hours, location, refunds, order status, internships, or support!"]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["when are you open", "working hours", "opening time", "business hours", "office timings"],
+      "responses": ["We're open Monday to Saturday, 9:00 AM to 6:00 PM IST."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["where are you located", "office address", "location", "where is your office"],
+      "responses": ["Our main office is located in Mumbai, Maharashtra."]
+    },
+    {
+      "tag": "pricing",
+      "patterns": ["price", "how much does it cost", "plans", "pricing", "subscription cost"],
+      "responses": ["Our Basic plan is ₹499/month and Pro is ₹1,299/month. Would you like details on the Pro plan?"]
+    },
+    {
+      "tag": "pro_plan_details",
+      "patterns": ["yes", "yeah", "tell me more", "details", "what is included", "sure"],
+      "context_filter": "pricing",
+      "responses": ["Pro includes unlimited projects, priority email support, API access, and analytics exports."]
+    },
+    {
+      "tag": "refund",
+      "patterns": ["refund policy", "get my money back", "cancel subscription", "want a refund"],
+      "responses": ["We offer a 14-day full refund on all new subscriptions. No questions asked."]
+    },
+    {
+      "tag": "support",
+      "patterns": ["contact support", "help desk", "email support", "talk to human", "customer care"],
+      "responses": ["You can reach our support team at support@example.com or call +91-90000-00000."]
+    },
+    {
+      "tag": "internship",
+      "patterns": ["internship info", "how to apply for internship", "internship duration", "ai internship"],
+      "responses": ["Our AI internship runs for 4 weeks with hands-on weekly projects and a review session."]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["order status", "track my order", "where is my order", "delivery update"],
+      "responses": ["In demo mode: your latest order is currently in transit and expected within 2 business days."]
+    }
+  ]
+}
